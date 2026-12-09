@@ -1,4 +1,4 @@
-const CACHE_NAME = "online-app-v1";
+const CACHE_NAME = "online-app-v2";
 
 const FILES_TO_CACHE = [
   "./",
